@@ -27,7 +27,7 @@ test = [
 [dependency-groups]
 lint = [
   "codespell==2.4.3",
-  "ruff==0.17.4",
+  "ruff==0.17.6",
   "ty==0.0.99",
 ]
 
